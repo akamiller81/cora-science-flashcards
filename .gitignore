@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+assets/source-pdf/
+*.log
+
+# Local dev tooling (preview server config)
+.claude/

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Hotspot Mapper</title>
+  <style>
+    body { font: 14px sans-serif; margin: 1rem; }
+    #stage { position: relative; display: inline-block; border: 1px solid #ccc; }
+    #stage img { display: block; max-width: 90vw; max-height: 70vh; }
+    .dot {
+      position: absolute;
+      width: 24px; height: 24px;
+      background: rgba(255, 137, 102, 0.8);
+      color: white;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transform: translate(-50%, -50%);
+      font-weight: bold;
+      pointer-events: none;
+    }
+    #output { width: 100%; height: 200px; font-family: monospace; }
+    button, input { padding: 6px 10px; margin: 2px; }
+  </style>
+</head>
+<body>
+  <h1>Hotspot Mapper</h1>
+  <p>Load an image, click each labeled part to add a hotspot, then copy the JSON into <code>cards.json</code>.</p>
+  <p>
+    <input type="file" id="file" accept="image/*">
+    <button id="undo">Undo last</button>
+    <button id="clear">Clear all</button>
+  </p>
+  <div id="stage">
+    <img id="img" alt="Drop or choose an image">
+  </div>
+  <p>
+    Label for last hotspot: <input type="text" id="label" placeholder="e.g., Nucleus">
+    <button id="apply">Apply label</button>
+  </p>
+  <h3>Hotspots JSON</h3>
+  <textarea id="output" readonly></textarea>
+
+  <script>
+    const stage = document.getElementById('stage');
+    const img = document.getElementById('img');
+    const output = document.getElementById('output');
+    const labelInput = document.getElementById('label');
+    let hotspots = [];
+
+    document.getElementById('file').addEventListener('change', e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      img.src = URL.createObjectURL(f);
+      hotspots = [];
+      render();
+    });
+
+    stage.addEventListener('click', e => {
+      if (e.target === img || e.target === stage) {
+        const r = img.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width)  * 100;
+        const y = ((e.clientY - r.top)  / r.height) * 100;
+        hotspots.push({
+          id: 'h' + (hotspots.length + 1),
+          x: Math.round(x * 10) / 10,
+          y: Math.round(y * 10) / 10,
+          answer: '',
+          alts: [],
+        });
+        render();
+      }
+    });
+
+    document.getElementById('apply').addEventListener('click', () => {
+      if (hotspots.length === 0) return;
+      hotspots[hotspots.length - 1].answer = labelInput.value.trim();
+      labelInput.value = '';
+      render();
+    });
+
+    document.getElementById('undo').addEventListener('click', () => {
+      hotspots.pop();
+      render();
+    });
+    document.getElementById('clear').addEventListener('click', () => {
+      hotspots = [];
+      render();
+    });
+
+    function render() {
+      stage.querySelectorAll('.dot').forEach(d => d.remove());
+      hotspots.forEach((h, i) => {
+        const d = document.createElement('div');
+        d.className = 'dot';
+        d.style.left = h.x + '%';
+        d.style.top  = h.y + '%';
+        d.textContent = i + 1;
+        stage.appendChild(d);
+      });
+      output.value = JSON.stringify(hotspots, null, 2);
+    }
+  </script>
+</body>
+</html>

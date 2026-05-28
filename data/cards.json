@@ -1,0 +1,1498 @@
+{
+  "version": 1,
+  "user": {
+    "name": "Cora"
+  },
+  "topics": [
+    {
+      "id": "method",
+      "name": "Scientific Method"
+    },
+    {
+      "id": "cells",
+      "name": "Cells & Cell Theory"
+    },
+    {
+      "id": "body",
+      "name": "Human Body Systems"
+    },
+    {
+      "id": "genetics",
+      "name": "Genetics"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "card-001",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Independent variable",
+      "a": "The variable being changed or manipulated by the experimenter.",
+      "sourceItem": 1
+    },
+    {
+      "id": "card-002",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Dependent variable",
+      "a": "The variable being measured by the experimenter, it responds to the change in the independent variable.",
+      "sourceItem": 2
+    },
+    {
+      "id": "card-003",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Controlled variable/Constants",
+      "a": "Variables that could cause a change in the experiment and must be kept the same across all groups and test subjects in the experiment",
+      "sourceItem": 3
+    },
+    {
+      "id": "card-004",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Experimental group",
+      "a": "The group receiving the experiment. This is the group where the experimenter is changing the independent variable amongst the test subjects",
+      "sourceItem": 4
+    },
+    {
+      "id": "card-005",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Control/Control group",
+      "a": "The group being kept under normal conditions, to provide an established comparison group to be able to determine if the independent variable caused a change in the experimental group",
+      "sourceItem": 5
+    },
+    {
+      "id": "card-006",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Hypothesis",
+      "a": "An educated guess, written in an \u201cIf, then\u201d statement, based upon research the experimenter did to answer their question",
+      "sourceItem": 6
+    },
+    {
+      "id": "card-007",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Define: Observation",
+      "a": "Information gathered using your five senses. This information can be qualitative, information denoting a quality that the subject being observed possesses, such as color or texture, or quantitative, information that had been measured and quantified in a numerical format, such as length or volume.",
+      "sourceItem": 7
+    },
+    {
+      "id": "card-008",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is the difference between qualitative and quantitative data?",
+      "a": "Qualitative data is information about a quality possessed by the test subjects. This can be things like color, sound, smell, taste, or texture. For example, a plant\u2019s leaves turned yellow during the experiment. Quantitative data is information that has been measured using a measurement tool and is represented by a numerical value. For example, a rate of growth over time expressed in cm/week.",
+      "sourceItem": 8
+    },
+    {
+      "id": "card-009",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "Is an experiment valid if it has more than one independent variable? Why or why not.",
+      "a": "No. If there is more than one variable manipulated in an experiment, then the researcher can not, with certainty, determine which variable elicited the documented change in the dependent variable.",
+      "sourceItem": 10
+    },
+    {
+      "id": "card-010",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Prokaryotic",
+      "a": "Small, unicellular, and do not contain membrane bound organelles.",
+      "sourceItem": 11
+    },
+    {
+      "id": "card-011",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Eukaryotic",
+      "a": "Large, unicellular and multicellular, contains membrane bound organelles.",
+      "sourceItem": 12
+    },
+    {
+      "id": "card-012",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Cell Membrane",
+      "a": "Found in all cells, made of phospholipids, it controls the movement of materials into and out of the cell.",
+      "sourceItem": 13
+    },
+    {
+      "id": "card-013",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Cell Wall",
+      "a": "Found in plant cells and some prokaryotic cells, the cell wall provides structure, support, and protection to the cell. It is found outside the cell membrane.",
+      "sourceItem": 14
+    },
+    {
+      "id": "card-014",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Nucleus",
+      "a": "Found in eukaryotic cells, this membrane bound organelle stores the DNA and directs the cell\u2019s activities.",
+      "sourceItem": 15
+    },
+    {
+      "id": "card-015",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Nucleolus",
+      "a": "Found in eukaryotic cells, the nucleolus is found within the nucleus. It contains RNA which it uses to make ribosomes.",
+      "sourceItem": 16
+    },
+    {
+      "id": "card-016",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Nuclear Membrane",
+      "a": "Found in eukaryotic cells, the nuclear membrane surrounds the nucleus, controlling what moves into and out of the nucleus.",
+      "sourceItem": 17
+    },
+    {
+      "id": "card-017",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: DNA",
+      "a": "Found in all cells, this double helix structure holds the genetic blueprint for the organism.",
+      "sourceItem": 18
+    },
+    {
+      "id": "card-018",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Chromosomes",
+      "a": "Found in all cells, this is made of DNA, and contains instructions for traits and characteristics.",
+      "sourceItem": 19
+    },
+    {
+      "id": "card-019",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Cytoplasm",
+      "a": "Found in all cells, this is a jelly-like fluid that surrounds the organelles and holds them in place.",
+      "sourceItem": 20
+    },
+    {
+      "id": "card-020",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Smooth Endoplasmic Reticulum(SER)",
+      "a": "Found in eukaryotic cells, the smooth endoplasmic reticulum is a membrane bound organelle that primarily functions in lipid synthesis and drug/poison detoxification.",
+      "sourceItem": 21
+    },
+    {
+      "id": "card-021",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Rough Endoplasmic Reticulum(RER)",
+      "a": "Found in eukaryotic cells, this membrane bound organelle has ribosomes attached to its membrane, which it uses to synthesize, then modify proteins to be embedded in the cell membrane or secreted from the cell.",
+      "sourceItem": 22
+    },
+    {
+      "id": "card-022",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Ribosomes",
+      "a": "Found in all cells, this sub-cellular structure is found floating in the cytoplasm. It makes proteins to be used by the cell.",
+      "sourceItem": 23
+    },
+    {
+      "id": "card-023",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Mitochondria",
+      "a": "Found in eukaryotic cells, this membrane bound organelle generates energy for the cell through chemical reactions, using glucose to make ATP.",
+      "sourceItem": 24
+    },
+    {
+      "id": "card-024",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Golgi Bodies",
+      "a": "Found in eukaryotic cells, this stack of flattened membranous disks packages and ships proteins and other materials throughout the cell and to the cell membrane for secretion.",
+      "sourceItem": 25
+    },
+    {
+      "id": "card-025",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Lysosomes",
+      "a": "Found in animal cells, this membrane bound organelle is filled with hydrolytic enzymes. It is responsible for breaking down cellular waste and transporting the waste products to the cell membrane for secretion. If the lysosomes break open, the cell will be broken down.",
+      "sourceItem": 26
+    },
+    {
+      "id": "card-026",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Vacuoles",
+      "a": "Found in eukaryotic cells, these are membrane bound storage sacks, filled with water, nutrients, proteins, etc. In plants they are large, central, and permanent. In animals, they are small and impermanent.",
+      "sourceItem": 27
+    },
+    {
+      "id": "card-027",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Define: Chloroplast",
+      "a": "Found in plant cells, these membrane bound organelles are filled with a pigment called chlorophyll, which it uses to absorb solar energy. It will use the absorbed solar energy to make glucose for the plant in a process called photosynthesis.",
+      "sourceItem": 28
+    },
+    {
+      "id": "card-028",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "List the three parts of the modern cell theory.",
+      "a": "All cells come from preexisting cells. Cells are the basic units of life. All organisms are made of at least one cell.",
+      "sourceItem": 32
+    },
+    {
+      "id": "card-029",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Explain the difference between multicellular and unicellular.",
+      "a": "Multicellular means an organism is made of multiple types of cells. Unicellular means that an organism is made of one single cell.",
+      "sourceItem": 34
+    },
+    {
+      "id": "card-030",
+      "type": "flashcard",
+      "topic": "cells",
+      "q": "Which types of cells can be unicellular and which can be multicellular?",
+      "a": "Prokaryotes can only be unicellular, while eukaryotes can be either multicellular or unicellular.",
+      "sourceItem": 35
+    },
+    {
+      "id": "card-031",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "List all the organ systems.",
+      "a": "Digestive, excretory, reproductive, respiratory, immune, nervous, skeletal, muscular, endocrine, circulatory, integumentary.",
+      "sourceItem": 36
+    },
+    {
+      "id": "card-032",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the digestive system?",
+      "a": "The digestive system is responsible for the intake of food, breaking that food down into usable nutrients, and the elimination of solid waste.",
+      "sourceItem": 37
+    },
+    {
+      "id": "card-033",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the respiratory system?",
+      "a": "The respiratory system is responsible for exchanging gases with the environment. It takes in oxygen and releases carbon dioxide.",
+      "sourceItem": 38
+    },
+    {
+      "id": "card-034",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the excretory system?",
+      "a": "The excretory system is responsible for the elimination of liquid wastes filtered from the blood.",
+      "sourceItem": 39
+    },
+    {
+      "id": "card-035",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the circulatory system?",
+      "a": "To transport red blood cells as well as nutrients, gasses, and cellular wastes around the body.",
+      "sourceItem": 40
+    },
+    {
+      "id": "card-036",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the skeletal system?",
+      "a": "To provide structure and support to the body and protection to some of the internal organs.",
+      "sourceItem": 41
+    },
+    {
+      "id": "card-037",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the muscular system?",
+      "a": "To produce voluntary and involuntary movement.",
+      "sourceItem": 42
+    },
+    {
+      "id": "card-038",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the nervous system?",
+      "a": "To send and receive signals throughout the body, coordinating the body\u2019s response to its changing environments.",
+      "sourceItem": 43
+    },
+    {
+      "id": "card-039",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the endocrine system?",
+      "a": "To produce and release chemical messengers called hormones, which control growth, metabolism, and development. They also help maintain homeostasis.",
+      "sourceItem": 44
+    },
+    {
+      "id": "card-040",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the integumentary system?",
+      "a": "The integumentary system acts as a protective barrier between the inside of the body and the outside environment.",
+      "sourceItem": 45
+    },
+    {
+      "id": "card-041",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the lymphatic system?",
+      "a": "The lymphatic and immune system work to protect the body from pathogens, storing the white blood cells and lymphatic fluid, and filtering the lymphatic fluid of extracellular waste",
+      "sourceItem": 46
+    },
+    {
+      "id": "card-042",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the reproductive system?",
+      "a": "To produce reproductive cells, called gametes. The female reproductive system is also responsible for the care and development of a fetus.",
+      "sourceItem": 47
+    },
+    {
+      "id": "card-043",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the mouth in relation to the digestive system?",
+      "a": "The mouth is the starting point of digestion. Food enters the mouth and is mechanically digested via chewing and chemically digested with the enzymes found in saliva.",
+      "sourceItem": 48
+    },
+    {
+      "id": "card-044",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the pancreas?",
+      "a": "The pancreas releases digestive enzymes, such as insulin, to aid in digestion of carbohydrates, lipids, and proteins.",
+      "sourceItem": 49
+    },
+    {
+      "id": "card-045",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the small intestine?",
+      "a": "The small intestine is responsible for nutrient absorption.",
+      "sourceItem": 50
+    },
+    {
+      "id": "card-046",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the large intestine?",
+      "a": "The large intestine is responsible for water absorption.",
+      "sourceItem": 51
+    },
+    {
+      "id": "card-047",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the kidneys?",
+      "a": "The kidneys are responsible for filtering liquid waste out of the blood.",
+      "sourceItem": 52
+    },
+    {
+      "id": "card-048",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the ureters?",
+      "a": "The ureters transport the filtered out wastes, mixed with some water, to the bladder.",
+      "sourceItem": 53
+    },
+    {
+      "id": "card-049",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the bladder?",
+      "a": "The bladder stores the wastes, now called urine, until it is expelled via the urethra.",
+      "sourceItem": 54
+    },
+    {
+      "id": "card-050",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the urethra?",
+      "a": "The urethra is responsible for expelling urine from the body.",
+      "sourceItem": 55
+    },
+    {
+      "id": "card-051",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the bronchi?",
+      "a": "The bronchi connects the trachea to the lungs, allowing air to move into the lungs and out to the trachea.",
+      "sourceItem": 56
+    },
+    {
+      "id": "card-052",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the alveoli?",
+      "a": "The alveoli are small membranous sacs at the ends of the bronchioles. They are wrapped in capillaries, and are the site of gas exchange between the respiratory system and the circulatory system, exchanging fresh oxygen for the waste gas carbon dioxide.",
+      "sourceItem": 57
+    },
+    {
+      "id": "card-053",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the diaphragm?",
+      "a": "The diaphragm is a muscle spanning across the body cavity underneath the lungs. When the diaphragm contracts, the body inhales, and when it relaxes the body exhales.",
+      "sourceItem": 58
+    },
+    {
+      "id": "card-054",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the thyroid gland?",
+      "a": "To produce and release thyroxin, a hormone responsible for regulating the body\u2019s growth rate, metabolism, and calcium storage.",
+      "sourceItem": 59
+    },
+    {
+      "id": "card-055",
+      "type": "flashcard",
+      "topic": "body",
+      "q": "What is the function of the hypothalamus?",
+      "a": "To communicate signals from the nervous system to the pituitary gland.",
+      "sourceItem": 60
+    },
+    {
+      "id": "card-056",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross Gg \u00d7 gg (green pea plant \u00d7 yellow pea plant). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 0GG:2Gg:2gg. Phenotype: 2Green:2yellow.",
+      "sourceItem": 66
+    },
+    {
+      "id": "card-057",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross TT \u00d7 Tt (tall plant \u00d7 tall plant). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 2TT:2Tt:0tt. Phenotype: 4 tall: 0 short.",
+      "sourceItem": 67
+    },
+    {
+      "id": "card-058",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross Tt \u00d7 tt (tall plant \u00d7 short plant). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 0TT:2Tt:2tt. Phenotype: 2 tall: 2 short.",
+      "sourceItem": 68
+    },
+    {
+      "id": "card-059",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross Rr \u00d7 rr (red flower \u00d7 white flower). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 0RR:2Rr:2rr. Phenotype: 2 red: 2 white.",
+      "sourceItem": 69
+    },
+    {
+      "id": "card-060",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross rr \u00d7 rr (white flower \u00d7 white flower). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 0RR:0Rr:4rr. Phenotype: 4 white: 0 other.",
+      "sourceItem": 70
+    },
+    {
+      "id": "card-061",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross BB \u00d7 BB (black chicken \u00d7 black chicken). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 4BB:0Bb:0bb. Phenotype: 4 Black: 0 other.",
+      "sourceItem": 71
+    },
+    {
+      "id": "card-062",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross homozygous dominant brown mouse \u00d7 heterozygous brown mouse (tan is the recessive color). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 2BB:2Bb:0bb. Phenotype: 4 Brown: 0 tan.",
+      "sourceItem": 72
+    },
+    {
+      "id": "card-063",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross two heterozygous white (brown fur is recessive) rabbits. What are the genotype and phenotype ratios?",
+      "a": "Genotype: 1WW:2Ww:1ww. Phenotype: 3 white:1 brown.",
+      "sourceItem": 73
+    },
+    {
+      "id": "card-064",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross two heterozygous red flowers (white flowers are recessive). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 1RR:2Rr:1rr. Phenotype: 3 red : 1 white.",
+      "sourceItem": 74
+    },
+    {
+      "id": "card-065",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross homozygous tall plant \u00d7 heterozygous tall plant (short is the recessive size). What are the genotype and phenotype ratios?",
+      "a": "Genotype: 2TT:2Tt:0tt. Phenotype: 4 tall: 0 short.",
+      "sourceItem": 75
+    },
+    {
+      "id": "card-066",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Cross heterozygous white rabbit \u00d7 homozygous black rabbit. What are the genotype and phenotype ratios?",
+      "a": "Genotype: 0WW:2Ww:2ww. Phenotype: 2 white: 2 black.",
+      "sourceItem": 76
+    },
+    {
+      "id": "card-067",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Define: heterozygous",
+      "a": "A genotype composed of two different alleles, ex. Bb or Ww",
+      "sourceItem": 77
+    },
+    {
+      "id": "card-068",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Define: homozygous",
+      "a": "A genotype composed of two of the same alleles, ex. BB or ww",
+      "sourceItem": 78
+    },
+    {
+      "id": "card-069",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Define: genotype",
+      "a": "The specific combinations of alleles that an organism has for a given trait, represented by capital and lowercase letters.",
+      "sourceItem": 79
+    },
+    {
+      "id": "card-070",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Define: phenotype",
+      "a": "The physical trait that an organism has, determined by that organism\u2019s genotype.",
+      "sourceItem": 80
+    },
+    {
+      "id": "card-071",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Define: allele",
+      "a": "The variations of a specific gene.",
+      "sourceItem": 81
+    },
+    {
+      "id": "card-072",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Write three examples of a homozygous dominant genotype.",
+      "a": "BB, HH, ZZ.",
+      "sourceItem": 82
+    },
+    {
+      "id": "card-073",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Write three examples of a heterozygous genotype.",
+      "a": "Bb, Hh, Tt.",
+      "sourceItem": 83
+    },
+    {
+      "id": "card-074",
+      "type": "flashcard",
+      "topic": "genetics",
+      "q": "Write three examples of a homozygous recessive genotype.",
+      "a": "bb, hh, tt.",
+      "sourceItem": 84
+    },
+    {
+      "id": "card-075",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 1 of the scientific method, and what happens during it?",
+      "a": "Ask a question. An experimenter asks a question based upon an observation they made or a wondering they have.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-076",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 2 of the scientific method, and what happens during it?",
+      "a": "Research and collect information. After asking a question, the experimenter would do background research surrounding their question so they can better understand the subject pertaining to their question so they can effectively formulate a hypothesis and design an experiment.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-077",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 3 of the scientific method, and what happens during it?",
+      "a": "Formulate a hypothesis. The experimenter would propose an answer to their research question in an \"if, then, because\" statement. They should refer back to the research they completed in step two and propose a realistic answer.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-078",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 4 of the scientific method, and what happens during it?",
+      "a": "Design an experiment and test the hypothesis. Decide how to test the hypothesis, write up the procedure and set-up of the experiment, including the materials needed to complete the experiment.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-079",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 5 of the scientific method, and what happens during it?",
+      "a": "Observe the experiment. As the experiment progresses, make observations and measurements of the test subjects in both the experimental and control groups. Document the observations in a data table.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-080",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 6 of the scientific method, and what happens during it?",
+      "a": "Collect and interpret the data from the experiment. Review the data recorded from the experiment and calculate any necessary averages. Compare the different groups' results and determine the results of the experiment.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-081",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "What is step 7 of the scientific method, and what happens during it?",
+      "a": "Draw conclusions and report your results. Based on the interpretations of the experimental data, decide if the hypothesis was proven correct or incorrect. Compile all the information that had been written and collected (procedure, materials lists, recorded data and observations) into a document detailing the process and results of the experiment. This document would then be shared with the experimenter's peers \u2014 a class, or the scientific community as a whole.",
+      "sourceItem": 9
+    },
+    {
+      "id": "card-082",
+      "type": "flashcard",
+      "topic": "method",
+      "q": "List all 7 steps of the scientific method in order.",
+      "a": "1) Ask a question. 2) Research and collect information. 3) Formulate a hypothesis. 4) Design an experiment and test the hypothesis. 5) Observe the experiment. 6) Collect and interpret the data. 7) Draw conclusions and report your results.",
+      "sourceItem": 9
+    },
+    {
+      "id": "label-plant-cell",
+      "type": "label",
+      "topic": "cells",
+      "title": "Label the plant cell",
+      "image": "assets/plant-cell.png",
+      "sourceItem": 31,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 30.0,
+          "y": 22.0,
+          "answer": "Mitochondria",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 50.0,
+          "y": 28.0,
+          "answer": "Nuclear membrane",
+          "alts": []
+        },
+        {
+          "id": "h3",
+          "x": 55.0,
+          "y": 38.0,
+          "answer": "Nucleus",
+          "alts": []
+        },
+        {
+          "id": "h4",
+          "x": 62.0,
+          "y": 35.0,
+          "answer": "Nucleolus",
+          "alts": []
+        },
+        {
+          "id": "h5",
+          "x": 33.0,
+          "y": 30.0,
+          "answer": "Chloroplast",
+          "alts": []
+        },
+        {
+          "id": "h6",
+          "x": 68.0,
+          "y": 40.0,
+          "answer": "Rough ER",
+          "alts": [
+            "RER",
+            "Rough Endoplasmic Reticulum"
+          ]
+        },
+        {
+          "id": "h7",
+          "x": 37.0,
+          "y": 55.0,
+          "answer": "Vacuole",
+          "alts": [
+            "Central Vacuole",
+            "Large Central Vacuole"
+          ]
+        },
+        {
+          "id": "h8",
+          "x": 65.0,
+          "y": 52.0,
+          "answer": "Smooth ER",
+          "alts": [
+            "SER",
+            "Smooth Endoplasmic Reticulum"
+          ]
+        },
+        {
+          "id": "h9",
+          "x": 40.0,
+          "y": 68.0,
+          "answer": "Cytoplasm",
+          "alts": []
+        },
+        {
+          "id": "h10",
+          "x": 62.0,
+          "y": 65.0,
+          "answer": "Golgi body",
+          "alts": [
+            "Golgi bodies",
+            "Golgi apparatus"
+          ]
+        },
+        {
+          "id": "h11",
+          "x": 25.0,
+          "y": 92.0,
+          "answer": "Cell wall",
+          "alts": []
+        },
+        {
+          "id": "h12",
+          "x": 72.0,
+          "y": 90.0,
+          "answer": "Cell membrane",
+          "alts": []
+        }
+      ]
+    },
+    {
+      "id": "label-animal-cell",
+      "type": "label",
+      "topic": "cells",
+      "title": "Label the animal cell",
+      "image": "assets/animal-cell.png",
+      "sourceItem": 33,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 28.0,
+          "y": 22.0,
+          "answer": "Mitochondria",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 50.0,
+          "y": 23.0,
+          "answer": "Nuclear membrane",
+          "alts": []
+        },
+        {
+          "id": "h3",
+          "x": 52.0,
+          "y": 36.0,
+          "answer": "Nucleus",
+          "alts": []
+        },
+        {
+          "id": "h4",
+          "x": 57.0,
+          "y": 33.0,
+          "answer": "Nucleolus",
+          "alts": []
+        },
+        {
+          "id": "h5",
+          "x": 28.0,
+          "y": 35.0,
+          "answer": "Ribosome",
+          "alts": [
+            "Ribosomes"
+          ]
+        },
+        {
+          "id": "h6",
+          "x": 68.0,
+          "y": 36.0,
+          "answer": "Rough ER",
+          "alts": [
+            "RER",
+            "Rough Endoplasmic Reticulum"
+          ]
+        },
+        {
+          "id": "h7",
+          "x": 35.0,
+          "y": 55.0,
+          "answer": "Vacuole",
+          "alts": [
+            "Vacuoles"
+          ]
+        },
+        {
+          "id": "h8",
+          "x": 62.0,
+          "y": 52.0,
+          "answer": "Smooth ER",
+          "alts": [
+            "SER",
+            "Smooth Endoplasmic Reticulum"
+          ]
+        },
+        {
+          "id": "h9",
+          "x": 38.0,
+          "y": 65.0,
+          "answer": "Cytoplasm",
+          "alts": []
+        },
+        {
+          "id": "h10",
+          "x": 60.0,
+          "y": 65.0,
+          "answer": "Golgi body",
+          "alts": [
+            "Golgi bodies",
+            "Golgi apparatus"
+          ]
+        },
+        {
+          "id": "h11",
+          "x": 35.0,
+          "y": 78.0,
+          "answer": "Lysosome",
+          "alts": [
+            "Lysosomes"
+          ]
+        },
+        {
+          "id": "h12",
+          "x": 68.0,
+          "y": 78.0,
+          "answer": "Cell membrane",
+          "alts": []
+        }
+      ]
+    },
+    {
+      "id": "label-skin",
+      "type": "label",
+      "topic": "body",
+      "title": "Label the layers of the skin",
+      "image": "assets/skin-layers.png",
+      "sourceItem": 61,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 75.0,
+          "y": 28.0,
+          "answer": "Epidermis",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 75.0,
+          "y": 52.0,
+          "answer": "Dermis",
+          "alts": []
+        },
+        {
+          "id": "h3",
+          "x": 75.0,
+          "y": 82.0,
+          "answer": "Subcutaneous Fat",
+          "alts": [
+            "Subcutaneous",
+            "Hypodermis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "label-digestive",
+      "type": "label",
+      "topic": "body",
+      "title": "Label the parts of the digestive system",
+      "image": "assets/digestive.png",
+      "sourceItem": 62,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 45.0,
+          "y": 9.0,
+          "answer": "Mouth",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 42.0,
+          "y": 13.0,
+          "answer": "Pharynx",
+          "alts": []
+        },
+        {
+          "id": "h3",
+          "x": 47.0,
+          "y": 18.0,
+          "answer": "Epiglottis",
+          "alts": []
+        },
+        {
+          "id": "h4",
+          "x": 47.0,
+          "y": 28.0,
+          "answer": "Esophagus",
+          "alts": []
+        },
+        {
+          "id": "h5",
+          "x": 37.0,
+          "y": 45.0,
+          "answer": "Liver",
+          "alts": []
+        },
+        {
+          "id": "h6",
+          "x": 52.0,
+          "y": 47.0,
+          "answer": "Stomach",
+          "alts": []
+        },
+        {
+          "id": "h7",
+          "x": 38.0,
+          "y": 50.0,
+          "answer": "Gallbladder",
+          "alts": []
+        },
+        {
+          "id": "h8",
+          "x": 50.0,
+          "y": 55.0,
+          "answer": "Pancreas",
+          "alts": []
+        },
+        {
+          "id": "h9",
+          "x": 40.0,
+          "y": 62.0,
+          "answer": "Large Intestine",
+          "alts": []
+        },
+        {
+          "id": "h10",
+          "x": 35.0,
+          "y": 72.0,
+          "answer": "Appendix",
+          "alts": []
+        },
+        {
+          "id": "h11",
+          "x": 52.0,
+          "y": 75.0,
+          "answer": "Small Intestine",
+          "alts": []
+        },
+        {
+          "id": "h12",
+          "x": 45.0,
+          "y": 90.0,
+          "answer": "Rectum",
+          "alts": []
+        }
+      ]
+    },
+    {
+      "id": "label-respiratory",
+      "type": "label",
+      "topic": "body",
+      "title": "Label the parts of the respiratory system",
+      "image": "assets/respiratory.png",
+      "sourceItem": 63,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 45.0,
+          "y": 18.0,
+          "answer": "Larynx",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 65.0,
+          "y": 32.0,
+          "answer": "Alveoli",
+          "alts": []
+        },
+        {
+          "id": "h3",
+          "x": 40.0,
+          "y": 35.0,
+          "answer": "Trachea",
+          "alts": []
+        },
+        {
+          "id": "h4",
+          "x": 47.0,
+          "y": 50.0,
+          "answer": "Bronchiole",
+          "alts": [
+            "Bronchioles"
+          ]
+        },
+        {
+          "id": "h5",
+          "x": 43.0,
+          "y": 55.0,
+          "answer": "Bronchi",
+          "alts": [
+            "Bronchus"
+          ]
+        },
+        {
+          "id": "h6",
+          "x": 60.0,
+          "y": 75.0,
+          "answer": "Lung",
+          "alts": [
+            "Lungs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "label-excretory",
+      "type": "label",
+      "topic": "body",
+      "title": "Label the parts of the excretory system",
+      "image": "assets/excretory.png",
+      "sourceItem": 64,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 45.0,
+          "y": 17.0,
+          "answer": "Kidney",
+          "alts": [
+            "Kidneys"
+          ]
+        },
+        {
+          "id": "h2",
+          "x": 40.0,
+          "y": 35.0,
+          "answer": "Ureter",
+          "alts": [
+            "Ureters"
+          ]
+        },
+        {
+          "id": "h3",
+          "x": 40.0,
+          "y": 75.0,
+          "answer": "Bladder",
+          "alts": []
+        },
+        {
+          "id": "h4",
+          "x": 40.0,
+          "y": 90.0,
+          "answer": "Urethra",
+          "alts": []
+        }
+      ]
+    },
+    {
+      "id": "label-skeleton",
+      "type": "label",
+      "topic": "body",
+      "title": "Label the skeleton",
+      "image": "assets/skeleton.png",
+      "sourceItem": 65,
+      "hotspots": [
+        {
+          "id": "h1",
+          "x": 52.0,
+          "y": 5.0,
+          "answer": "Skull",
+          "alts": []
+        },
+        {
+          "id": "h2",
+          "x": 57.0,
+          "y": 10.0,
+          "answer": "Mandible",
+          "alts": [
+            "Jaw"
+          ]
+        },
+        {
+          "id": "h3",
+          "x": 42.0,
+          "y": 17.0,
+          "answer": "Clavicle",
+          "alts": [
+            "Collarbone"
+          ]
+        },
+        {
+          "id": "h4",
+          "x": 37.0,
+          "y": 21.0,
+          "answer": "Scapula",
+          "alts": [
+            "Shoulder blade"
+          ]
+        },
+        {
+          "id": "h5",
+          "x": 37.0,
+          "y": 27.0,
+          "answer": "Humerus",
+          "alts": []
+        },
+        {
+          "id": "h6",
+          "x": 52.0,
+          "y": 25.0,
+          "answer": "Sternum",
+          "alts": []
+        },
+        {
+          "id": "h7",
+          "x": 46.0,
+          "y": 24.0,
+          "answer": "Ribs",
+          "alts": [
+            "Rib",
+            "Ribcage"
+          ]
+        },
+        {
+          "id": "h8",
+          "x": 35.0,
+          "y": 35.0,
+          "answer": "Ulna",
+          "alts": []
+        },
+        {
+          "id": "h9",
+          "x": 37.0,
+          "y": 38.0,
+          "answer": "Radius",
+          "alts": []
+        },
+        {
+          "id": "h10",
+          "x": 50.0,
+          "y": 38.0,
+          "answer": "Vertebrae",
+          "alts": [
+            "Spine",
+            "Vertebra",
+            "Spinal column"
+          ]
+        },
+        {
+          "id": "h11",
+          "x": 55.0,
+          "y": 42.0,
+          "answer": "Pelvis",
+          "alts": [
+            "Hip"
+          ]
+        },
+        {
+          "id": "h12",
+          "x": 52.0,
+          "y": 46.0,
+          "answer": "Sacrum",
+          "alts": []
+        },
+        {
+          "id": "h13",
+          "x": 30.0,
+          "y": 47.0,
+          "answer": "Carpus",
+          "alts": [
+            "Wrist"
+          ]
+        },
+        {
+          "id": "h14",
+          "x": 30.0,
+          "y": 52.0,
+          "answer": "Metacarpus",
+          "alts": [
+            "Metacarpals"
+          ]
+        },
+        {
+          "id": "h15",
+          "x": 30.0,
+          "y": 58.0,
+          "answer": "Phalanges",
+          "alts": [
+            "Finger bones",
+            "Fingers"
+          ]
+        },
+        {
+          "id": "h16",
+          "x": 55.0,
+          "y": 62.0,
+          "answer": "Femur",
+          "alts": [
+            "Thigh bone"
+          ]
+        },
+        {
+          "id": "h17",
+          "x": 57.0,
+          "y": 67.0,
+          "answer": "Patella",
+          "alts": [
+            "Kneecap"
+          ]
+        },
+        {
+          "id": "h18",
+          "x": 57.0,
+          "y": 75.0,
+          "answer": "Tibia",
+          "alts": [
+            "Shin bone"
+          ]
+        },
+        {
+          "id": "h19",
+          "x": 57.0,
+          "y": 78.0,
+          "answer": "Fibula",
+          "alts": []
+        },
+        {
+          "id": "h20",
+          "x": 45.0,
+          "y": 92.0,
+          "answer": "Tarsus",
+          "alts": [
+            "Ankle"
+          ]
+        },
+        {
+          "id": "h21",
+          "x": 48.0,
+          "y": 94.0,
+          "answer": "Metatarsus",
+          "alts": [
+            "Metatarsals"
+          ]
+        },
+        {
+          "id": "h22",
+          "x": 45.0,
+          "y": 96.0,
+          "answer": "Phalanges",
+          "alts": [
+            "Toe bones",
+            "Toes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort-pro-euk",
+      "type": "sort",
+      "topic": "cells",
+      "title": "Sort each organelle: Prokaryote only / Both / Eukaryote only",
+      "sourceItem": 29,
+      "buckets": [
+        {
+          "id": "pro",
+          "label": "Prokaryote only"
+        },
+        {
+          "id": "both",
+          "label": "Both"
+        },
+        {
+          "id": "euk",
+          "label": "Eukaryote only"
+        }
+      ],
+      "items": [
+        {
+          "label": "Cell membrane",
+          "bucket": "both"
+        },
+        {
+          "label": "Cytoplasm",
+          "bucket": "both"
+        },
+        {
+          "label": "DNA",
+          "bucket": "both"
+        },
+        {
+          "label": "Chromosomes",
+          "bucket": "both"
+        },
+        {
+          "label": "Ribosomes",
+          "bucket": "both"
+        },
+        {
+          "label": "Cell wall",
+          "bucket": "both"
+        },
+        {
+          "label": "Nucleus",
+          "bucket": "euk"
+        },
+        {
+          "label": "Nucleolus",
+          "bucket": "euk"
+        },
+        {
+          "label": "Nuclear membrane",
+          "bucket": "euk"
+        },
+        {
+          "label": "RER",
+          "bucket": "euk"
+        },
+        {
+          "label": "SER",
+          "bucket": "euk"
+        },
+        {
+          "label": "Mitochondria",
+          "bucket": "euk"
+        },
+        {
+          "label": "Golgi body",
+          "bucket": "euk"
+        },
+        {
+          "label": "Lysosomes",
+          "bucket": "euk"
+        },
+        {
+          "label": "Vacuoles",
+          "bucket": "euk"
+        },
+        {
+          "label": "Chloroplast",
+          "bucket": "euk"
+        }
+      ]
+    },
+    {
+      "id": "sort-plant-animal",
+      "type": "sort",
+      "topic": "cells",
+      "title": "Sort each organelle: Plant only / Both / Animal only",
+      "sourceItem": 30,
+      "buckets": [
+        {
+          "id": "plant",
+          "label": "Plant only"
+        },
+        {
+          "id": "both",
+          "label": "Both"
+        },
+        {
+          "id": "animal",
+          "label": "Animal only"
+        }
+      ],
+      "items": [
+        {
+          "label": "Chloroplast",
+          "bucket": "plant"
+        },
+        {
+          "label": "Cell wall",
+          "bucket": "plant"
+        },
+        {
+          "label": "Nucleus",
+          "bucket": "both"
+        },
+        {
+          "label": "Nucleolus",
+          "bucket": "both"
+        },
+        {
+          "label": "Nuclear membrane",
+          "bucket": "both"
+        },
+        {
+          "label": "RER",
+          "bucket": "both"
+        },
+        {
+          "label": "SER",
+          "bucket": "both"
+        },
+        {
+          "label": "Mitochondria",
+          "bucket": "both"
+        },
+        {
+          "label": "Vacuole",
+          "bucket": "both"
+        },
+        {
+          "label": "DNA",
+          "bucket": "both"
+        },
+        {
+          "label": "Chromosomes",
+          "bucket": "both"
+        },
+        {
+          "label": "Ribosomes",
+          "bucket": "both"
+        },
+        {
+          "label": "Golgi body",
+          "bucket": "both"
+        },
+        {
+          "label": "Cell membrane",
+          "bucket": "both"
+        },
+        {
+          "label": "Cytoplasm",
+          "bucket": "both"
+        },
+        {
+          "label": "Lysosomes",
+          "bucket": "animal"
+        }
+      ]
+    }
+  ]
+}
